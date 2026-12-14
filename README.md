@@ -1,58 +1,50 @@
-# SIVA.OS
+# SIVA.OS 🖥️
 
-> An experimental interactive portfolio by SIVAGURU M.
+**A portfolio you can take apart.** Move the pointer over a project card, watch the page respond, then follow the effect back to the component that draws it.
 
-SIVA.OS is a creative developer portfolio built as an interactive digital experience rather than a traditional portfolio website.
+[Explore the source](siva-web/src) · [Run locally](#run-locally) · [Play Neon Arena](https://neon-arena-1.vercel.app/)
 
-It combines modern web development, 3D interfaces, motion design, AI exploration, and experimental UI to showcase my projects, skills, certificates, and journey as an Information Technology student and developer.
+## The interface tour
 
-## ✦ Explore
+| Stop | What to try |
+| --- | --- |
+| 01 · Home | Move the cursor across the animated background, then use the navigation to jump to a section. |
+| 02 · Skills | Browse the tools and languages Sivaguru is learning and using. |
+| 03 · Projects | Compare the featured work with the rest of the collection. Each card lists its technologies. |
+| 04 · Certificates | Look for new credentials here as Sivaguru adds them. |
+| 05 · Contact | Find Sivaguru’s profiles and ways to get in touch. |
 
-- Interactive 3D experience
-- Creative project showcase
-- Web development experiments
-- AI & technology exploration
-- Skills and developer toolkit
-- Certificate archive
-- Resume
-- Interactive terminal & easter eggs
-- Custom cursor and micro-interactions
-- Responsive mobile experience
+## Behind the scenes
 
-## ⚙️ Built With
+The app lives in [`siva-web/`](siva-web). React and TypeScript assemble the sections, Tailwind CSS styles the glass panels, and Framer Motion handles animation. Vite runs the local server and builds the site.
 
-- React
-- TypeScript
-- Vite
-- Three.js
-- React Three Fiber
-- GSAP
-- Lenis
-- Tailwind CSS
+| To change | Start here |
+| --- | --- |
+| Page order | [App.tsx](siva-web/src/App.tsx) |
+| Cursor, background and scroll effects | [UI components](siva-web/src/components/ui) |
+| Project cards and other page sections | [Section components](siva-web/src/components/sections) |
+| Portfolio content | [Data files](siva-web/src/data) |
 
-## 🚀 Featured Project
+## Run locally
 
-### NEON ARENA
+With Node.js and npm installed, start at the repository root.
 
-An interactive browser game with a neon visual direction and immersive web experience.
+```sh
+cd siva-web
+npm install
+npm run dev
+```
 
-Live Demo: https://neon-arena-1.vercel.app/
+Open the local URL Vite prints. To check a production build, run `npm run build` followed by `npm run preview` in the same directory. The output is in `siva-web/dist/`.
 
-## 👨‍💻 About
+## Featured project
 
-I'm SIVAGURU M, a B.Tech Information Technology student and developer interested in web development, AI-assisted development, UI/UX, Linux, creative technology, and building practical projects.
+[**Neon Arena**](https://neon-arena-1.vercel.app/) drops you into a shrinking arena with seven bots. [Browse the game repository](https://github.com/sivaguru2532d-lab/neon-arena).
 
-My approach is simple:
+## About the developer
 
-**BUILD → BREAK → LEARN → CREATE**
+Sivaguru M is a B.Tech Information Technology student interested in web development, AI-assisted development, UI design, Linux and creative technology.
 
-## 🔗 Connect
+**Build → Break → Learn → Create**
 
-- GitHub: https://github.com/sivaguru2532d-lab
-- LinkedIn: https://www.linkedin.com/in/sivaguru-m-b84175370
-- Portfolio: https://sivaguru-portfolio-two.vercel.app/
-
----
-
-### SIVA.OS
-**BUILD • LEARN • CREATE**
+[GitHub](https://github.com/sivaguru2532d-lab) · [LinkedIn](https://www.linkedin.com/in/sivaguru-m-b84175370) · [Personal portfolio](https://sivaguru-portfolio-two.vercel.app/)
