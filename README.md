@@ -1,20 +1,27 @@
 # SIVA.OS 🖥️
 
-**A portfolio you can take apart.** Move the pointer over a project card, watch the page respond, then follow the effect back to the component that draws it.
+**Sivaguru M’s portfolio boots like an operating system.** Start at the desktop, jump to the Lab or press `~` to open the built-in terminal.
 
-[Explore the source](siva-web/src) · [Run locally](#run-locally) · [Play Neon Arena](https://neon-arena-1.vercel.app/)
+[**Launch SIVA.OS ↗**](https://sivaos.vercel.app/) · [Explore the source](siva-web/src) · [Run locally](#run-locally)
 
-## The interface tour
+## The live interface tour
 
-| Stop | What to try |
+| Section | What to try |
 | --- | --- |
-| 01 · Home | Move the cursor across the animated background, then use the navigation to jump to a section. |
-| 02 · Skills | Browse the tools and languages Sivaguru is learning and using. |
-| 03 · Projects | Compare the featured work with the rest of the collection. Each card lists its technologies. |
-| 04 · Certificates | Look for new credentials here as Sivaguru adds them. |
-| 05 · Contact | Find Sivaguru’s profiles and ways to get in touch. |
+| 00 · Root | Open **Map** for a constellation view or use **CLI** to bring up the terminal. |
+| 01 · Identity | Read how Sivaguru approaches programming, interfaces and AI-assisted development. |
+| 02 · Lab | Filter the projects by Games or Systems and select **Inspect Specs** on a project. |
+| 03 · Stack | Switch between languages, tools and focus domains to explore the toolkit. |
+| 04 · Archive | Browse the portfolio archive. |
+| 05 · Signal | Find ways to get in touch. |
+
+## Controls
+
+Scroll through the sections or choose a numbered destination. Use **Volume** to adjust sound and **YT Station** to pick a music or learning stream.
 
 ## Behind the scenes
+
+The live site has an operating-system interface. The source checked into this repository is a separate portfolio version with a scrolling layout, animated background and custom cursor.
 
 The app lives in [`siva-web/`](siva-web). React and TypeScript assemble the sections, Tailwind CSS styles the glass panels, and Framer Motion handles animation. Vite runs the local server and builds the site.
 
